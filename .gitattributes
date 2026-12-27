@@ -1,3 +1,4 @@
 ganyu_17days_final.mp4 filter=lfs diff=lfs merge=lfs -text
 ganyu_17days_v2.mp4 filter=lfs diff=lfs merge=lfs -text
 ganyu_17days_v3.mp4 filter=lfs diff=lfs merge=lfs -text
+ganyu_17days_v4.mp4 filter=lfs diff=lfs merge=lfs -text
