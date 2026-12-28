@@ -1,1 +1,2 @@
 langta_2025_v1.mp4 filter=lfs diff=lfs merge=lfs -text
+langta_2025_v2.mp4 filter=lfs diff=lfs merge=lfs -text
